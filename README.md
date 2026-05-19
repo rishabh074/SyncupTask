@@ -42,6 +42,18 @@ npm run dev
 
 ---
 
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/Screenshot%202026-05-19%20170646.png)
+
+### Admin Page
+![Admin Page](screenshots/Screenshot%202026-05-19%20171048.png)
+
+---
+
+
+
 ## API Endpoints
 
 GET /feed
